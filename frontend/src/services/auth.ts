@@ -29,3 +29,8 @@ export function loginApi(
     body: JSON.stringify({ usuario: identificador, clave }),
   });
 }
+
+/** Devuelve el usuario dueño del token y su rol actual. */
+export function obtenerUsuarioActual(): Promise<UsuarioApi> {
+  return apiFetch<UsuarioApi>('/auth/me');
+}
