@@ -6,8 +6,8 @@ name: monoschinos-prod
 #   cp .env.prod.example .env.prod   # completar secretos
 #   docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
 #
-# - MySQL NO publica puertos: solo se llega desde el backend.
-# - El backend se publica en el puerto 80 de la EC2.
+# - MySQL y el backend no publican puertos hacia internet.
+# - Nginx sirve el frontend y redirige /api al backend en el puerto 80.
 # - Abrir en el Security Group solo 22 (tu IP) y 80 (internet).
 # ============================================================
 services:
@@ -55,9 +55,23 @@ services:
       APP_LOGIN_MAX_INTENTOS: "${APP_LOGIN_MAX_INTENTOS:-5}"
       APP_LOGIN_VENTANA_MINUTOS: "${APP_LOGIN_VENTANA_MINUTOS:-15}"
       APP_LOGIN_BLOQUEO_MINUTOS: "${APP_LOGIN_BLOQUEO_MINUTOS:-15}"
-    ports:
-      - "80:8080"
+    expose:
+      - "8080"
     mem_limit: 900m
+    networks:
+      - monoschinos
+
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    image: monoschinos-frontend:prod
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+    mem_limit: 128m
     networks:
       - monoschinos
 

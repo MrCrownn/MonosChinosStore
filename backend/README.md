@@ -479,19 +479,19 @@ Resumen:
 2. Abrir únicamente SSH (22) desde la IP administrativa y HTTP (80) desde
    internet.
 3. Instalar Docker y clonar el repositorio.
-4. Ejecutar `docker compose -f docker-compose.prod.yml --env-file .env.prod up -d`.
-5. Publicar `dist/` en un bucket S3 con sitio web estático.
-6. Configurar `CORS_ORIGINS` con la URL del sitio.
+4. Construir las imágenes del backend y del frontend.
+5. Ejecutar `docker compose -f docker-compose.prod.yml --env-file .env.prod up -d`.
+6. Nginx sirve el frontend y redirige `/api` al backend.
 
-El backend se publica en el puerto **80** de la instancia y MySQL no publica
-puertos.
+Nginx publica el puerto **80**. El backend y MySQL solo son accesibles dentro
+de la red de Docker.
 
 ## Conexión con el frontend
 
 El frontend se encuentra en `frontend/` y consume la API mediante rutas `/api`.
 En desarrollo, Vite redirige las peticiones a `http://127.0.0.1:8081`. En
-producción se compila con `VITE_API_URL=http://IP_ELASTICA` y el backend habilita
-ese origen mediante CORS.
+producción, Nginx sirve el build de React y redirige `/api` al backend, por lo
+que el sitio y la API comparten origen y no se requiere CORS.
 
 Pantallas principales:
 
