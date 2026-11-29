@@ -11,7 +11,7 @@ registro de auditoría.
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS |
 | Backend | Java 17, Spring Boot 4, Spring Security, JWT |
 | Base de datos | MySQL 8 |
-| Despliegue | Docker Compose en EC2: Nginx, backend y MySQL |
+| Despliegue | Docker Compose en EC2 y frontend estático en S3 |
 
 ## Estructura
 
@@ -22,13 +22,11 @@ registro de auditoría.
 │   ├── src/main/resources/  configuración y datos iniciales
 │   ├── Dockerfile
 │   ├── docker-compose.yml           # desarrollo: backend + MySQL
-│   ├── docker-compose.prod.yml      # producción: Nginx + backend + MySQL
+│   ├── docker-compose.prod.yml      # producción: una instancia EC2
 │   └── GUIA-DESPLIEGUE-AWS.md
 └── frontend/                aplicación React
     ├── src/
     ├── public/img/
-    ├── Dockerfile
-    ├── nginx.conf
     └── vite.config.ts
 ```
 
