@@ -1,0 +1,29 @@
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editores
+.idea/
+.vscode/
+*.iml
+
+# Variables de entorno (nunca subir credenciales)
+.env
+.env.*
+!.env.example
+!.env.prod.example
+
+# Dependencias y builds
+node_modules/
+dist/
+target/
+
+# Base local / H2
+data/
+
+# Logs
+*.log
+
+# Temporales de json-server
+.~db.json

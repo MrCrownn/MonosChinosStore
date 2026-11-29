@@ -1,0 +1,70 @@
+name: monoschinos-prod
+
+# ============================================================
+# Produccion en una sola EC2 (AWS Academy Learner Lab).
+#
+#   cp .env.prod.example .env.prod   # completar secretos
+#   docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
+#
+# - MySQL NO publica puertos: solo se llega desde el backend.
+# - El backend se publica en el puerto 80 de la EC2.
+# - Abrir en el Security Group solo 22 (tu IP) y 80 (internet).
+# ============================================================
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD:?Falta MYSQL_ROOT_PASSWORD en .env.prod}"
+      MYSQL_DATABASE: "${DB_NAME:-monoschinos}"
+      MYSQL_USER: "${DB_USER:-monoschinos}"
+      MYSQL_PASSWORD: "${DB_PASSWORD:?Falta DB_PASSWORD en .env.prod}"
+      TZ: "${TZ:-America/Santiago}"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 20s
+    mem_limit: 768m
+    networks:
+      - monoschinos
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: monoschinos-backend:prod
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      SERVER_PORT: "8080"
+      SPRING_DATASOURCE_URL: "jdbc:mysql://mysql:3306/${DB_NAME:-monoschinos}?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=UTF-8"
+      SPRING_DATASOURCE_USERNAME: "${DB_USER:-monoschinos}"
+      SPRING_DATASOURCE_PASSWORD: "${DB_PASSWORD:?Falta DB_PASSWORD en .env.prod}"
+      APP_JWT_SECRET: "${JWT_SECRET:?Falta JWT_SECRET en .env.prod}"
+      APP_JWT_EXPIRATION_MS: "${JWT_EXPIRATION_MS:-1800000}"
+      APP_CORS_ALLOWED_ORIGINS: "${CORS_ORIGINS:?Falta CORS_ORIGINS en .env.prod}"
+      APP_SEED_ENABLED: "${SEED_ENABLED:-true}"
+      APP_SEED_ADMIN_PASSWORD: "${ADMIN_PASSWORD:?Falta ADMIN_PASSWORD en .env.prod}"
+      APP_SEED_DEMO_PASSWORD: "${DEMO_USER_PASSWORD:?Falta DEMO_USER_PASSWORD en .env.prod}"
+      APP_LOGIN_MAX_INTENTOS: "${APP_LOGIN_MAX_INTENTOS:-5}"
+      APP_LOGIN_VENTANA_MINUTOS: "${APP_LOGIN_VENTANA_MINUTOS:-15}"
+      APP_LOGIN_BLOQUEO_MINUTOS: "${APP_LOGIN_BLOQUEO_MINUTOS:-15}"
+    ports:
+      - "80:8080"
+    mem_limit: 900m
+    networks:
+      - monoschinos
+
+networks:
+  monoschinos:
+    name: monoschinos-prod
+
+volumes:
+  mysql_data:
+    name: monoschinos-prod-mysql-data

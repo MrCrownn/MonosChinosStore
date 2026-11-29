@@ -1,0 +1,390 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "codigo": "NAR-F01",
+      "nombre": "Nendoroid Naruto Uzumaki",
+      "categoria": "Figura",
+      "precio": 45990,
+      "precioAnt": 52990,
+      "stock": 15,
+      "activo": true,
+      "desc": "Figura Nendoroid de Naruto Uzumaki (Shippuden) con rostros intercambiables y accesorios. Good Smile Company.",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh6E5gEp8TDpn9051cOheMr5ccSiRmVYK3szdHxEzo-MyqJzoCcF_DdE4&s=10",
+      "marca": "Good Smile Company"
+    },
+    {
+      "id": 2,
+      "codigo": "RZ-F01",
+      "nombre": "Figura Scale Rem Re:Zero 1/7",
+      "categoria": "Figura",
+      "precio": 89990,
+      "precioAnt": 0,
+      "stock": 8,
+      "activo": true,
+      "desc": "Figura a escala 1/7 de Rem (Re:Zero kara Hajimeru Isekai Seikatsu). Alta calidad de pintura y base decorativa. Kadokawa.",
+      "img": "https://s.pacn.ws/1/p/14e/727447.1.jpg?v=rfb697",
+      "marca": "Kadokawa / Kadokawa Collection"
+    },
+    {
+      "id": 3,
+      "codigo": "OP-F01",
+      "nombre": "Figura Monkey D. Luffy Gear 5",
+      "categoria": "Figura",
+      "precio": 64990,
+      "precioAnt": 72990,
+      "stock": 12,
+      "activo": true,
+      "desc": "Figura de Luffy en su forma Gear 5 (One Piece). PVC de alta calidad con efectos de llama. Banpresto / Bandai Spirits.",
+      "img": "https://images-cdn.ubuy.co.in/667bcd489b10c2160c4c1b6a-monkey-d-luffy-gear-5-figure-anime.jpg",
+      "marca": "Bandai Spirits / Banpresto"
+    },
+    {
+      "id": 4,
+      "codigo": "DS-F01",
+      "nombre": "Figura Tanjiro Kamado Water Breathing",
+      "categoria": "Figura",
+      "precio": 52990,
+      "precioAnt": 0,
+      "stock": 10,
+      "activo": true,
+      "desc": "Figura de Tanjiro Kamado con efecto Water Breathing (Kimetsu no Yaiba). Edición especial con base de efectos translúcidos.",
+      "img": "https://cdn11.bigcommerce.com/s-rpnfvj/images/stencil/1280x1280/products/8576/141890/item_0000013722_Du6M1D2g_03__25036.1629266827.jpg",
+      "marca": "Aniplex / Kotobukiya"
+    },
+    {
+      "id": 5,
+      "codigo": "OP-M01",
+      "nombre": "One Piece Vol. 1-3 Pack",
+      "categoria": "Manga",
+      "precio": 15990,
+      "precioAnt": 0,
+      "stock": 25,
+      "activo": true,
+      "desc": "Pack de los primeros 3 volúmenes de One Piece (Edición japonesa original). Eiichiro Oda / Shueisha.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg",
+      "marca": "Shueisha / Jump Comics"
+    },
+    {
+      "id": 6,
+      "codigo": "NAR-M01",
+      "nombre": "Naruto Vol. 1-5 Pack",
+      "categoria": "Manga",
+      "precio": 24990,
+      "precioAnt": 28990,
+      "stock": 20,
+      "activo": true,
+      "desc": "Pack de los primeros 5 volúmenes de Naruto (Edición japonesa). Masashi Kishimoto / Shueisha.",
+      "img": "https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg",
+      "marca": "Shueisha / Jump Comics"
+    },
+    {
+      "id": 7,
+      "codigo": "DB-M01",
+      "nombre": "Dragon Ball Vol. 1-3 Edición Kanzenban",
+      "categoria": "Manga",
+      "precio": 18990,
+      "precioAnt": 0,
+      "stock": 18,
+      "activo": true,
+      "desc": "Edición Kanzenban de los primeros volúmenes de Dragon Ball. Akira Toriyama / Shueisha. Papel de alta calidad.",
+      "img": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Facdn-us.mitiendanube.com%2Fstores%2F597%2F723%2Fproducts%2Fdragonballkzb03-eee9f4832e4beac8cb17558955431501-640-0.jpg&f=1&nofb=1&ipt=af582af2da13fc8a695f5093983a1318bb0834d9d8609008f85c2e80f80a3695",
+      "marca": "Shueisha / Jump Comics"
+    },
+    {
+      "id": 8,
+      "codigo": "TG-C01",
+      "nombre": "THE GAZETTE - Stacked 24h",
+      "categoria": "CD",
+      "precio": 14990,
+      "precioAnt": 0,
+      "stock": 6,
+      "activo": true,
+      "desc": "Álbum 'Stacked 24h' de THE GAZETTE (Visual Kei). Edición original importada de Japón con booklet completo.",
+      "img": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic%2Fv4%2Fc4%2F6b%2F8d%2Fc46b8d7a-499a-bd20-fc9e-18ea858cdf67%2FKICS-1311-1400.jpg%2F1200x1200bf-60.jpg&f=1&nofb=1&ipt=1ffd5127b0efb495f2101cfd74504be34122d3fbc940b73a8c912bb831d9ac5b",
+      "marca": "Sony Music / King Records"
+    },
+    {
+      "id": 9,
+      "codigo": "OOR-C01",
+      "nombre": "[ALBUM] Jinsei×Boku= (Limited Edition)",
+      "categoria": "CD",
+      "precio": 12990,
+      "precioAnt": 15990,
+      "stock": 10,
+      "activo": true,
+      "desc": "El álbum definitivo que consagró a ONE OK ROCK a nivel mundial.",
+      "img": "/img/jinseiboku.webp",
+      "marca": "A-Sketch"
+    },
+    {
+      "id": 10,
+      "codigo": "AIM-C01",
+      "nombre": "Aimer - Walpurgis",
+      "categoria": "CD",
+      "precio": 13990,
+      "precioAnt": 0,
+      "stock": 8,
+      "activo": true,
+      "desc": "Single 'Walpurgis' de Aimer. Cantante japonesa famosa por openings/endings de anime.",
+      "img": "/img/walpurgis.jpg",
+      "marca": "SACRA MUSIC / Sony Music"
+    },
+    {
+      "codigo": "TOT-M01",
+      "nombre": "Llavero Totoro - Mi Vecino Totoro",
+      "categoria": "Merch",
+      "precio": 3990,
+      "precioAnt": 0,
+      "stock": 35,
+      "activo": true,
+      "desc": "Llavero metálico esmaltado de Totoro (Studio Ghibli). Detalle premium.",
+      "img": "/img/totoro.jpeg",
+      "marca": "Studio Ghibli / Benelic",
+      "id": 11
+    },
+    {
+      "codigo": "DS-M01",
+      "nombre": "Poster Demon Slayer Edición Limitada",
+      "categoria": "Merch",
+      "precio": 7990,
+      "precioAnt": 9990,
+      "stock": 20,
+      "activo": true,
+      "desc": "Poster oficial Kimetsu no Yaiba (Demon Slayer) tamaño A3.",
+      "img": "/img/poster_demon_slayer.jpg",
+      "marca": "Aniplex / Ufotable",
+      "id": 12
+    },
+    {
+      "id": 13,
+      "codigo": "AKG-C01",
+      "nombre": "ASIAN KUNG-FU GENERATION - Sol-fa",
+      "categoria": "CD",
+      "precio": 17990,
+      "precioAnt": 21990,
+      "stock": 8,
+      "activo": true,
+      "desc": "Segundo álbum de estudio de AKFG (2004). Incluye \"Rewrite\" (opening de Fullmetal Alchemist) y \"Kimi no Machi Made\". Edición japonesa importada con booklet.",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/90/54/9b90547e-6743-bd7b-4d17-c6a485c0124e/4560427295664.jpg/600x600bb.jpg",
+      "marca": "Ki/oon Music / Sony Music"
+    },
+    {
+      "id": 14,
+      "codigo": "AKG-C02",
+      "nombre": "ASIAN KUNG-FU GENERATION - Fanclub",
+      "categoria": "CD",
+      "precio": 18990,
+      "precioAnt": 0,
+      "stock": 6,
+      "activo": true,
+      "desc": "Álbum \"Fanclub\" (2006), uno de los favoritos de los fans. Incluye \"World Apart\" y \"Kaidoku Funou\". Edición original japonesa.",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/95/bf/23/95bf23ed-6ff3-3374-2927-1944d1425b5b/jacket_KSCL00945B00Z_550.jpg/600x600bb.jpg",
+      "marca": "Ki/oon Music / Sony Music"
+    },
+    {
+      "id": 15,
+      "codigo": "AKG-C03",
+      "nombre": "ASIAN KUNG-FU GENERATION - Magic Disk",
+      "categoria": "CD",
+      "precio": 16990,
+      "precioAnt": 19990,
+      "stock": 5,
+      "activo": true,
+      "desc": "Sexto álbum de estudio (2010). Incluye \"Solanin\" y \"Maigoinu to Ame no Beat\". Importado de Japón.",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/82/77/ee/8277eec0-2bff-e173-acef-4ce9983dccba/jacket_KSCL01612B00Z_550.jpg/600x600bb.jpg",
+      "marca": "Ki/oon Music / Sony Music"
+    },
+    {
+      "id": 16,
+      "codigo": "ADO-C01",
+      "nombre": "Ado - Kyougen",
+      "categoria": "CD",
+      "precio": 24990,
+      "precioAnt": 29990,
+      "stock": 10,
+      "activo": true,
+      "desc": "Álbum debut de Ado (2022). Contiene \"Usseewa\", \"Gira Gira\" y \"Odo\". Edición japonesa con booklet de 32 páginas.",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/e9/c2/24e9c269-bee0-62e0-6de6-257db163ee5a/21UM1IM54074.rgb.jpg/600x600bb.jpg",
+      "marca": "Virgin Music / Universal Music Japan"
+    },
+    {
+      "id": 17,
+      "codigo": "ADO-C02",
+      "nombre": "Ado - Uta no Uta (ONE PIECE FILM RED)",
+      "categoria": "CD",
+      "precio": 22990,
+      "precioAnt": 0,
+      "stock": 9,
+      "activo": true,
+      "desc": "Banda sonora interpretada por Ado para ONE PIECE FILM RED (2022). Incluye \"New Genesis\", \"I'm Invincible\" y \"Backlight\".",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/42/a3/cc/42a3cc35-fdb7-2ae7-02f3-e5a90f32eb8e/22UMGIM74128.rgb.jpg/600x600bb.jpg",
+      "marca": "Universal Music Japan"
+    },
+    {
+      "id": 18,
+      "codigo": "ADO-C03",
+      "nombre": "Ado - Ado's Best Adobum",
+      "categoria": "CD",
+      "precio": 26990,
+      "precioAnt": 31990,
+      "stock": 7,
+      "activo": true,
+      "desc": "Primer álbum recopilatorio de Ado (2025) con sus mayores éxitos y colaboraciones. Edición importada de Japón.",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/be/c3/a6bec30f-8698-b206-73ad-a559e3f3edc6/25UMGIM35010.rgb.jpg/600x600bb.jpg",
+      "marca": "Universal Music Japan"
+    },
+    {
+      "id": 19,
+      "codigo": "LAR-C01",
+      "nombre": "L'Arc~en~Ciel - True",
+      "categoria": "CD",
+      "precio": 19990,
+      "precioAnt": 0,
+      "stock": 6,
+      "activo": true,
+      "desc": "Cuarto álbum de estudio (1996) y el más vendido de la banda. Visual Kei clásico con \"Flower\" y \"Lies\".",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/a0/e9/73a0e91b-710f-108c-bbe4-48d1d4223eed/jacket_KSXX00333B00Z_550.jpg/600x600bb.jpg",
+      "marca": "Ki/oon Music / Sony Music"
+    },
+    {
+      "id": 20,
+      "codigo": "LAR-C02",
+      "nombre": "L'Arc~en~Ciel - ray",
+      "categoria": "CD",
+      "precio": 19990,
+      "precioAnt": 23990,
+      "stock": 5,
+      "activo": true,
+      "desc": "Álbum de 1999 lanzado junto a \"ark\". Incluye \"HONEY\", \"Snow Drop\" y \"Driver's High\".",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/05/75/73057550-20ab-d063-2eeb-1aad04319174/jacket_KSC200283B00Z_550.jpg/600x600bb.jpg",
+      "marca": "Ki/oon Music / Sony Music"
+    },
+    {
+      "id": 21,
+      "codigo": "LAR-C03",
+      "nombre": "L'Arc~en~Ciel - BUTTERFLY",
+      "categoria": "CD",
+      "precio": 21990,
+      "precioAnt": 0,
+      "stock": 4,
+      "activo": true,
+      "desc": "Álbum de 2012 con \"Chase\" y \"XXX\". Edición Deluxe de importación con material extra.",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/2f/3a/312f3a1e-d7e0-f0af-d527-a3455af51da7/jacket_KSXX00334B00Z_550.jpg/600x600bb.jpg",
+      "marca": "Ki/oon Music / Sony Music"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "usuario": "admin",
+      "nombre": "Administrador",
+      "email": "admin@demo.cl",
+      "clave": "Admin123",
+      "rol": "admin",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "usuario": "ncorona",
+      "nombre": "Nicolás Corona",
+      "email": "ncorona@demo.cl",
+      "clave": "12345678",
+      "rol": "user",
+      "activo": true
+    },
+    {
+      "id": 3,
+      "usuario": "igarin",
+      "nombre": "Ignacio Garín",
+      "email": "igarin@demo.cl",
+      "clave": "12345678",
+      "rol": "user",
+      "activo": false
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Figura",
+      "img": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 2,
+      "nombre": "Manga",
+      "img": "https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 3,
+      "nombre": "CD",
+      "img": "https://images.unsplash.com/photo-1539375665275-f9de415ef9ac?w=600&auto=format&fit=crop&q=80"
+    },
+    {
+      "nombre": "Merch",
+      "img": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80",
+      "id": 4
+    }
+  ],
+  "pedidos": [
+    {
+      "cliente": "sadsa",
+      "email": "sadsa@gmaill.com",
+      "direccion": "asdsa",
+      "metodoPago": "Tarjeta",
+      "items": [
+        {
+          "id": 1,
+          "nombre": "Nendoroid Naruto Uzumaki",
+          "precio": 45990,
+          "cantidad": 1
+        },
+        {
+          "id": 4,
+          "nombre": "Figura Tanjiro Kamado Water Breathing",
+          "precio": 52990,
+          "cantidad": 1
+        },
+        {
+          "id": 11,
+          "nombre": "Llavero Totoro - Mi Vecino Totoro",
+          "precio": 3990,
+          "cantidad": 9
+        },
+        {
+          "id": 12,
+          "nombre": "Poster Demon Slayer Edición Limitada",
+          "precio": 7990,
+          "cantidad": 1
+        }
+      ],
+      "subtotal": 142880,
+      "envio": 0,
+      "total": 142880,
+      "fecha": "2026-11-02T01:18:45.362Z",
+      "id": 1,
+      "usuario": "invitado",
+      "estado": "pendiente"
+    },
+    {
+      "usuario": "ncorona",
+      "estado": "enviado",
+      "cliente": "sadsa",
+      "email": "adas@asdsa.com",
+      "direccion": "sadsadsa",
+      "metodoPago": "Contra entrega",
+      "items": [
+        {
+          "id": 1,
+          "nombre": "Nendoroid Naruto Uzumaki",
+          "precio": 45990,
+          "cantidad": 5
+        }
+      ],
+      "subtotal": 229950,
+      "envio": 0,
+      "total": 229950,
+      "fecha": "2026-11-02T01:45:30.361Z",
+      "id": 2
+    }
+  ]
+}
